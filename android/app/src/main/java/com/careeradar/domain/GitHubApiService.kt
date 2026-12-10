@@ -1,13 +1,13 @@
 package com.careeradar.domain
 
 import com.careeradar.model.GitHubConfig
-import io.ktor.client.*
 import kotlinx.serialization.*
 import kotlinx.serialization.json.*
 import retrofit2.Retrofit
-import retrofit2.converter.gson.GsonConverterFactory
+import retrofit2.converter.kotlinx.serialization.asConverterFactory
 import retrofit2.http.*
 import java.util.Base64
+import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 
@@ -130,10 +130,11 @@ object GitHubRetrofitFactory {
             }
             .build()
 
+        val json = Json { ignoreUnknownKeys = true; isLenient = true }
         val retrofit = Retrofit.Builder()
             .baseUrl("https://api.github.com/")
             .client(client)
-            .addConverterFactory(GsonConverterFactory.create())
+            .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
             .build()
 
         return retrofit.create(GitHubApiService::class.java)

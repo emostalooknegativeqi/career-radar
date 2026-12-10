@@ -137,7 +137,7 @@ fun MoreScreen(vm: CareerRadarViewModel, onNavigate: (String) -> Unit) {
  * Configurações — substituir/apagar credencial (token via Keystore).
  */
 @Composable
-fun SettingsScreen(vm: CareerRadarViewModel, onCleared: () -> Unit) {
+fun SettingsScreen(vm: CareerRadarViewModel, onCleared: () -> Unit, onReconfigure: () -> Unit = {}) {
     var showConfirm by remember { mutableStateOf(false) }
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),
@@ -149,7 +149,7 @@ fun SettingsScreen(vm: CareerRadarViewModel, onCleared: () -> Unit) {
                 "Você pode substituí-lo reconfigurando ou apagá-lo abaixo.",
             style = MaterialTheme.typography.bodyMedium
         )
-        Button(onClick = { onNavigateSetup(vm) }, modifier = Modifier.fillMaxWidth()) { Text("Reconfigurar acesso ao GitHub") }
+        Button(onClick = onReconfigure, modifier = Modifier.fillMaxWidth()) { Text("Reconfigurar acesso ao GitHub") }
         OutlinedButton(
             onClick = { showConfirm = true },
             modifier = Modifier.fillMaxWidth(),
@@ -173,9 +173,3 @@ fun SettingsScreen(vm: CareerRadarViewModel, onCleared: () -> Unit) {
     }
 }
 
-private fun onNavigateSetup(vm: CareerRadarViewModel) {
-    // A navegação real é feita pela NavHost (rota "setup"); aqui apenas limpa estado visual se necessário.
-    // Mantido simples: o botão acima já está dentro da NavHost; a ação efetiva é navegar.
-    // Para evitar acoplamento, a tela SettingsScreen recebe onCleared apenas para apagar.
-    // A reconfiguração é acessada apagando e voltando ao Setup, ou via rota direta quando disponível.
-}

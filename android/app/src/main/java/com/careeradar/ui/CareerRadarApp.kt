@@ -81,7 +81,13 @@ fun CareerRadarApp(vm: CareerRadarViewModel = viewModel()) {
             composable("more") { MoreScreen(vm, onNavigate = { navController.navigate(it) }) }
             composable("history") { HistoryScreen(vm) }
             composable("favorites") { FavoritesScreen(vm) }
-            composable("settings") { SettingsScreen(vm, onCleared = { navController.navigate("setup") { popUpTo(0) { inclusive = true } } }) }
+            composable("settings") {
+                SettingsScreen(
+                    vm,
+                    onCleared = { navController.navigate("setup") { popUpTo(0) { inclusive = true } } },
+                    onReconfigure = { navController.navigate("setup") }
+                )
+            }
             composable("setup") { SetupScreen(vm) { navController.navigate("home") { popUpTo("home") { inclusive = true } } } }
             composable(
                 route = "opportunity_detail/{id}",

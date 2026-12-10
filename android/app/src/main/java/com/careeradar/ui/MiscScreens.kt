@@ -31,10 +31,12 @@ fun HistoryScreen(vm: CareerRadarViewModel) {
         modifier = Modifier.fillMaxSize()
     ) {
         item { Text("Histórico", style = MaterialTheme.typography.headlineMedium) }
-        Text(
-            "Organizado pela data de descoberta/criação. Os arquivos diários completos ficam em data/history/ no repositório.",
-            style = MaterialTheme.typography.bodySmall
-        )
+        item {
+            Text(
+                "Organizado pela data de descoberta/criação. Os arquivos diários completos ficam em data/history/ no repositório.",
+                style = MaterialTheme.typography.bodySmall
+            )
+        }
 
         if (groupedOpps.isEmpty() && groupedNews.isEmpty() && groupedEvents.isEmpty() && groupedPosts.isEmpty()) {
             item { EmptyState("Histórico vazio", "Após sincronizar, as pesquisas anteriores aparecem aqui por data.") }
@@ -78,7 +80,7 @@ fun FavoritesScreen(vm: CareerRadarViewModel) {
         modifier = Modifier.fillMaxSize()
     ) {
         item { Text("Favoritos", style = MaterialTheme.typography.headlineMedium) }
-        Text("Preservados mesmo após novas sincronizações.", style = MaterialTheme.typography.bodySmall)
+        item { Text("Preservados mesmo após novas sincronizações.", style = MaterialTheme.typography.bodySmall) }
 
         if (savedOpps.isEmpty() && savedPosts.isEmpty() && savedNews.isEmpty() && savedEvents.isEmpty()) {
             item { EmptyState("Nada salvo ainda", "Toque no marcador em uma vaga, notícia, evento ou publicação para salvar.") }

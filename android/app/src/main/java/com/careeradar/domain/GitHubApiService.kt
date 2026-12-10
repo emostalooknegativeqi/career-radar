@@ -9,7 +9,6 @@ import retrofit2.http.*
 import java.util.Base64
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
-import okhttp3.logging.HttpLoggingInterceptor
 
 /**
  * Cliente Retrofit para GitHub REST API.
@@ -111,15 +110,11 @@ data class WorkflowRun(
 
 /**
  * Factory do Retrofit com token injetado via interceptor.
- * LoggingInterceptor em BODY está desabilitado propositalmente para não vazar token.
+ * Nenhum interceptor de logging é usado: nada de requisições com o token em log.
  */
 object GitHubRetrofitFactory {
     fun create(token: String): GitHubApiService {
-        val logging = HttpLoggingInterceptor().apply {
-            level = HttpLoggingInterceptor.Level.NONE
-        }
         val client = OkHttpClient.Builder()
-            .addInterceptor(logging)
             .addInterceptor { chain ->
                 val original = chain.request()
                 val requestBuilder = original.newBuilder()

@@ -5,7 +5,10 @@ Uso:
 
 Passos: coletores independentes -> classificação -> deduplicação -> armazenamento JSON.
 Se uma fonte falhar, as demais continuam. Nunca inventa resultados.
-Sem dependência de API paga de IA. Geração de textos é etapa externa/opcional e não é simulada aqui.
+O armazenamento mescla com os dados existentes (ver storage/json_store.py):
+uma coleta vazia ou parcial nunca apaga vagas/notícias/eventos já curados.
+Sem dependência de API paga de IA. Geração de textos é etapa externa/opcional
+e não é simulada aqui.
 """
 from __future__ import annotations
 
@@ -13,6 +16,8 @@ import argparse
 from datetime import date
 from pathlib import Path
 
+from backend.collectors.abralic import AbralicCollector
+from backend.collectors.iic_events import IicEventsCollector
 from backend.collectors.publishnews import PublishNewsCollector
 from backend.collectors.rss_collector import RssCollector
 from backend.processors.classify import classify_compatibility
@@ -26,10 +31,15 @@ def main() -> int:
     parser.add_argument("--force", default="false")
     args = parser.parse_args()
 
+    if args.force:
+        # A coleta sempre consulta as fontes ao vivo; --force é aceito por
+        # compatibilidade com o workflow e não altera o comportamento.
+        print(f"[run_all] --force={args.force} (registrado; a coleta sempre consulta as fontes)")
+
     data_dir = Path(args.data_dir)
     today = date.today()
 
-    collectors = [PublishNewsCollector(), RssCollector()]
+    collectors = [PublishNewsCollector(), RssCollector(), IicEventsCollector(), AbralicCollector()]
     collected = []
     for collector in collectors:
         try:
@@ -70,7 +80,7 @@ def main() -> int:
             "url": i.url,
             "publishedDate": i.published_date,
             "discoveredDate": i.discovered_date,
-            "eventDate": None,
+            "eventDate": i.event_date,
             "deadline": None,
             "location": None,
             "summary": i.summary,
@@ -80,8 +90,13 @@ def main() -> int:
         for i in deduplicate(event_items)
     ]
 
-    save_run(data_dir, opportunities, news=news, events=events)
-    print(f"[run_all] concluído: {len(opportunities)} oportunidade(s), {len(news)} notícia(s), {len(events)} evento(s) -> {data_dir}")
+    result = save_run(data_dir, opportunities, news=news, events=events)
+    total_opps = len(result["opportunities"])
+    print(
+        f"[run_all] concluído: {len(opportunities)} oportunidade(s) coletada(s) "
+        f"({total_opps} no total com a curadoria), {len(news)} notícia(s), "
+        f"{len(events)} evento(s) -> {data_dir}"
+    )
     return 0
 
 

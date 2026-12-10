@@ -4,8 +4,7 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import androidx.room.migration.Migration
-import androidx.sqlite.db.SupportSQLiteDatabase
+import androidx.room.TypeConverters
 import com.careeradar.model.Event
 import com.careeradar.model.NewsItem
 import com.careeradar.model.Opportunity
@@ -16,6 +15,7 @@ import com.careeradar.model.Post
     version = 1,
     exportSchema = false
 )
+@TypeConverters(Converters::class)
 abstract class AppDatabase : RoomDatabase() {
     abstract fun opportunityDao(): OpportunityDao
     abstract fun newsDao(): NewsDao
@@ -33,7 +33,9 @@ abstract class AppDatabase : RoomDatabase() {
                     AppDatabase::class.java,
                     "career_radar_db"
                 )
-                    .fallbackToDestructiveMigration()
+                    // Sem fallback destrutivo: favoritos/candidaturas não podem
+                    // ser apagados por uma mudança de schema. Migrações futuras
+                    // devem ser explícitas (version + Migration).
                     .build()
                 INSTANCE = instance
                 instance

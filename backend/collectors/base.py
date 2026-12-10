@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import time
 from abc import ABC, abstractmethod
-from datetime import date
+from datetime import datetime, timedelta, timezone
 
 import requests
 
@@ -24,8 +24,8 @@ class BaseCollector(ABC):
     name: str = "base"
 
     def today_sp(self) -> str:
-        # O workflow roda com TZ America/Sao_Paulo; aqui usamos a data local do runner.
-        return date.today().isoformat()
+        # America/Sao_Paulo está em UTC-3 desde o fim do horário de verão (2019).
+        return datetime.now(timezone(timedelta(hours=-3))).date().isoformat()
 
     @abstractmethod
     def collect(self) -> list[CollectedItem]:

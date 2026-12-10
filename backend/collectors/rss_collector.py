@@ -13,12 +13,10 @@ import feedparser
 from backend.collectors.base import BaseCollector
 from backend.models.schemas import CollectedItem
 
-# Feeds públicos verificáveis (ajuste conforme disponibilidade/robots).
-# Mantidos vazios por padrão para não assumir endpoints instáveis;
-# o PublishNews (HTML público) é a fonte primária ativa.
+# Feeds públicos verificados (link rel="alternate" type="application/rss+xml"
+# presente na página oficial em 10/12/2026). Se um feed falhar, os demais continuam.
 FEEDS: list[tuple[str, str, str]] = [
-    # (url_do_feed, nome_da_fonte, categoria)
-    # ("https://<fonte-oficial>/feed", "Fonte Oficial", "news"),
+    ("https://iicsanpaolo.esteri.it/pt/feed/", "IIC São Paulo", "event"),
 ]
 
 
@@ -35,8 +33,13 @@ class RssCollector(BaseCollector):
     def collect(self) -> list[CollectedItem]:
         items: list[CollectedItem] = []
         for feed_url, source_name, category in FEEDS:
+            # Busca com o User-Agent identificável do projeto (alguns feeds
+            # recusam clientes sem UA); feedparser só faz o parsing do XML.
+            feed_text = self.fetch_text(feed_url)
+            if not feed_text:
+                continue
             try:
-                parsed = feedparser.parse(feed_url)
+                parsed = feedparser.parse(feed_text)
             except Exception as exc:  # noqa: BLE001
                 print(f"[collector:rss] falha ao ler {feed_url}: {exc}")
                 continue

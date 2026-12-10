@@ -80,10 +80,12 @@ fun EventsScreen(vm: CareerRadarViewModel) {
         modifier = Modifier.fillMaxSize()
     ) {
         item { Text("Eventos e academia", style = MaterialTheme.typography.headlineMedium) }
-        Text(
-            "Congressos, simpósios, chamadas, bolsas e pós-graduação. Confira prazos no link oficial.",
-            style = MaterialTheme.typography.bodySmall
-        )
+        item {
+            Text(
+                "Congressos, simpósios, chamadas, bolsas e pós-graduação. Confira prazos no link oficial.",
+                style = MaterialTheme.typography.bodySmall
+            )
+        }
         if (events.isEmpty()) {
             item { EmptyState("Nenhum evento sincronizado", "Sincronize para baixar eventos do repositório.") }
         } else {

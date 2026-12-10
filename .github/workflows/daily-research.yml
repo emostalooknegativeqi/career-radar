@@ -15,6 +15,11 @@ on:
 permissions:
   contents: write
 
+# Evita dois runs escrevendo data/ ao mesmo tempo (push em cima de push).
+concurrency:
+  group: daily-research
+  cancel-in-progress: false
+
 jobs:
   research:
     runs-on: ubuntu-latest
@@ -28,7 +33,7 @@ jobs:
 
       - name: Setup timezone (America/Sao_Paulo)
         run: |
-          sudo timedatectl set-timezone America/Sao_Paulo || true
+          sudo timedatectl set-timezone America/Sao_Paulo
           date
 
       - name: Setup Python
@@ -43,16 +48,23 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/requirements.txt
 
+      - name: Testes do backend
+        run: python -m pytest backend/tests -q
+
       - name: Executar coleta, normalização e deduplicação
         env:
           PYTHONUNBUFFERED: "1"
+          # Em eventos agendados, inputs vem vazio; o fallback trata como "false".
+          FORCE_INPUT: ${{ inputs.force }}
         run: |
-          python -m backend.collectors.run_all --data-dir data --force="${{ inputs.force || 'false' }}"
+          python -m backend.collectors.run_all --data-dir data --force="${FORCE_INPUT:-false}"
 
       - name: Validar JSON gerado
         run: |
-          python -m json.tool data/latest.json > /dev/null
-          python -m json.tool data/metadata.json > /dev/null
+          for f in data/latest.json data/metadata.json data/opportunities/opportunities.json data/news.json data/events.json; do
+            python -m json.tool "$f" > /dev/null
+            echo "OK: $f"
+          done
           ls -R data
 
       - name: Commit somente se houver alterações

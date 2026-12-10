@@ -22,7 +22,7 @@ Não é um bot. O projeto escreve, revisa, pesquisa e organiza. Quem publica é 
 O projeto roda no OpenCode. Abra o terminal nesta pasta e inicie o OpenCode:
 
 ```powershell
-cd C:\Users\kamik\Downloads\linkedln-assistent\linkedin-manager
+cd C:\Users\kamik\Documents\career-radar
 opencode
 ```
 
@@ -86,12 +86,14 @@ Nenhuma credencial, senha ou cookie é armazenada. Nenhum dado privado de tercei
 
 Central pessoal no Android que consome os dados deste projeto a partir de um repositório privado no GitHub (`data/*.json`), com pesquisa diária automática às 08h17 (São Paulo) e solicitação manual pelo app — sem manter o computador ligado e sem serviços pagos.
 
+> **Cópia canônica:** todo o desenvolvimento é feito em `C:\Users\kamik\Documents\career-radar`. Qualquer cópia em Downloads é backup congelado e não deve ser usada para desenvolvimento.
+
 | Pasta | Função |
 |---|---|
 | `android/` | App Kotlin + Jetpack Compose (Material 3), Room offline, Keystore, Retrofit |
-| `backend/` | Coletores Python (PublishNews público, RSS/Atom), deduplicação e classificação de compatibilidade |
-| `data/` | `latest.json`, `metadata.json`, `history/AAAA-MM-DD.json`, `opportunities/`, `posts/` |
-| `.github/workflows/` | `daily-research.yml` (coleta + commit) e `android-build.yml` (APK debug como artefato) |
+| `backend/` | Coletores Python (PublishNews público, RSS/Atom do IIC-SP, agenda HTML do IIC-SP e home pública da ABRALIC), deduplicação, classificação de compatibilidade e mesclagem que preserva dados curados |
+| `data/` | `latest.json`, `metadata.json`, `news.json`, `events.json`, `history/AAAA-MM-DD.json`, `opportunities/opportunities.json`, `posts/posts.json` |
+| `.github/workflows/` | `daily-research.yml` (testes + coleta + commit) e `android-build.yml` (testes + APK debug como artefato) |
 | `docs/` | `INSTALLATION.md`, `GITHUB_SETUP.md`, `ARCHITECTURE.md` |
 
 **Uso rápido:** crie o repositório privado, gere um Fine-grained PAT (Contents: Read-only; Actions: Read and write), dispare **Android Build** para obter `app-debug.apk`, instale no celular e configure owner/repo/branch/workflow/token na primeira tela. **Sincronizar** baixa o que já está no GitHub; **Pesquisar agora** dispara o workflow e aguarda confirmação. Nada é publicado automaticamente no LinkedIn.

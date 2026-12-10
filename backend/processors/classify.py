@@ -99,13 +99,12 @@ def classify_compatibility(item: CollectedItem, today: date) -> CollectedItem:
             score += 1.0
             just.append(f"Prazo (1) — publicada há {age_days} dia(s).")
         elif pub > today:
-            score += 0.5
-            just.append("Prazo (0,5) — data futura na fonte; confirmar.")
+            just.append("Prazo (0) — data futura na fonte; confirmar antes de se candidatar.")
         else:
             score += 0.5
             just.append(f"Prazo (0,5) — publicada há {age_days} dia(s); confirmar vigência.")
     else:
-        just.append("Prazo (0,5) — data de publicação não informada pela fonte.")
+        just.append("Prazo (0) — data de publicação não informada pela fonte.")
 
     # 5) Ferramenta
     tool_markers = ["excel", "office", "salesforce", "norma", "preparação", "revisão"]

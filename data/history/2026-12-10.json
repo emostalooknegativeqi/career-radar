@@ -1,9 +1,10 @@
 {
   "date": "2026-12-10",
-  "researchExecuted": false,
-  "newJobsFound": 0,
-  "newNewsFound": 0,
-  "newEventsFound": 0,
+  "researchExecuted": true,
+  "newJobsFound": 36,
+  "newNewsFound": 15,
+  "newEventsFound": 17,
   "newPostsSuggested": 0,
-  "notes": "Estrutura inicial. Os dados históricos anteriores estão em reports/ e networking/opportunities.md."
+  "notes": "Estrutura inicial. Os dados históricos anteriores estão em reports/ e networking/opportunities.md.",
+  "executedAt": "2026-12-10T01:44:17.849356-03:00"
 }

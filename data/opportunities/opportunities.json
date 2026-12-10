@@ -26,7 +26,10 @@
       "Prazo (0,5) — Anúncio de 27/10, mais de 30 dias em 10/12; ainda indicado como ativo em 09/12.",
       "Ferramenta (1) — Excel é ferramenta dominante do titular (Pacote Office)."
     ],
-    "skillsToDevelop": ["Excel avançado para editoração", "confirmação de vigência da vaga antes de se candidatar"],
+    "skillsToDevelop": [
+      "Excel avançado para editoração",
+      "confirmação de vigência da vaga antes de se candidatar"
+    ],
     "status": "nova",
     "saved": false,
     "applied": false
@@ -59,7 +62,10 @@
       "Prazo (0,5) — 23/10, >30 dias em 10/12.",
       "Ferramenta (0,5) — Tem prática com texto normatizado; falta vivência editorial formal."
     ],
-    "skillsToDevelop": ["Preparação de originais em ambiente de editora", "cotejo e padronização editorial"],
+    "skillsToDevelop": [
+      "Preparação de originais em ambiente de editora",
+      "cotejo e padronização editorial"
+    ],
     "status": "nova",
     "saved": true,
     "applied": false
@@ -90,7 +96,9 @@
       "Prazo (0,5) — 26/10, >30 dias.",
       "Ferramenta (0) — Espanhol avançado oral não corresponde ao perfil (oralidade em desenvolvimento)."
     ],
-    "skillsToDevelop": ["Espanhol oral para reuniões (hoje em desenvolvimento)"],
+    "skillsToDevelop": [
+      "Espanhol oral para reuniões (hoje em desenvolvimento)"
+    ],
     "status": "nova",
     "saved": false,
     "applied": false
@@ -121,7 +129,9 @@
       "Prazo (1) — 04/12, recém-publicada.",
       "Ferramenta (0,5) — Tem escrita premiada; tema exige repertório específico."
     ],
-    "skillsToDevelop": ["Repertório de conteúdo religioso (se avaliar como pertinente)"],
+    "skillsToDevelop": [
+      "Repertório de conteúdo religioso (se avaliar como pertinente)"
+    ],
     "status": "nova",
     "saved": false,
     "applied": false
@@ -153,7 +163,9 @@
       "Prazo (0,5) — 26/11, <30 dias em 10/12? 14 dias — sim (1). Ajustado para 1.",
       "Ferramenta (0) — Sem portfólio de marketing."
     ],
-    "skillsToDevelop": ["Portfólio de marketing digital (fora do foco atual)"],
+    "skillsToDevelop": [
+      "Portfólio de marketing digital (fora do foco atual)"
+    ],
     "status": "nova",
     "saved": false,
     "applied": false
@@ -181,6 +193,967 @@
     ],
     "skillsToDevelop": [],
     "status": "expirada",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-carochinha-editora-contrata-advogadoa-2b948161",
+    "title": "Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026",
+    "organization": "Nova Administrativo Carochinha Editora",
+    "url": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-global-editora-e-distribuidora-contrata-diagramador-de-livro-06f675d4",
+    "title": "Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Paulo (SP) 8 dezembro 2026",
+    "organization": "Nova Produção Gráfica Global Editora e Distribuidora",
+    "url": "https://www.publishnews.com.br/emprego/global-editora-e-distribuidora-contrata-diagramador-de-livros/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/global-editora-e-distribuidora-contrata-diagramador-de-livros/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-ibrap-educacao-contrata-assistente-comercial-vendas-9453a8a8",
+    "title": "Nova Comercial IBRAP Educação contrata Assistente Comercial – Vendas Vaga presencial em São Paulo (SP) 8 dezembro 2026",
+    "organization": "Nova Comercial IBRAP Educação",
+    "url": "https://www.publishnews.com.br/emprego/ibrap-educacao-contrata-assistente-comercial-vendas/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/ibrap-educacao-contrata-assistente-comercial-vendas/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-online-contrata-tradutora-freelancer-russo-portugues-c35fe6b1",
+    "title": "Nova Freelancer Editora Online contrata TRADUTOR(A) FREELANCER – RUSSO / PORTUGUÊS Vaga remota. Faixa salarial: A combinar 3 dezembro 2026",
+    "organization": "Nova Freelancer Editora Online",
+    "url": "https://www.publishnews.com.br/emprego/editora-online-contrata-tradutora-freelancer-russo-portugues/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-online-contrata-tradutora-freelancer-russo-portugues/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-narratix-contrata-analista-junior-de-novos-negocios-e-projet-5a75b313",
+    "title": "Nova Comercial Narratix contrata Analista Júnior de Novos Negócios e Projetos Especiais Vaga remota 1 dezembro 2026",
+    "organization": "Nova Comercial Narratix",
+    "url": "https://www.publishnews.com.br/emprego/narratix-contrata-analista-junior-de-novos-negocios-e-projetos-especiais/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/narratix-contrata-analista-junior-de-novos-negocios-e-projetos-especiais/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-manole-contrata-coordenadora-de-producao-grafica-5b9cf31c",
+    "title": "Nova Editorial Manole contrata Coordenador(a) de Produção Gráfica Vaga híbrida em Barueri (SP). Faixa salarial: A combinar 27 novembro 2026",
+    "organization": "Nova Editorial Manole",
+    "url": "https://www.publishnews.com.br/emprego/manole-contrata-coordenadora-de-producao-grafica/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-coordenadora-de-producao-grafica/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-record-contrata-editor-assistente-ii-005210a5",
+    "title": "Nova Editorial Editora Record contrata Editor Assistente II Vaga presencial em Rio de Janeiro (RJ) 27 novembro 2026",
+    "organization": "Nova Editorial Editora Record",
+    "url": "https://www.publishnews.com.br/emprego/editora-record-contrata-editor-assistente-ii/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-record-contrata-editor-assistente-ii/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-acao-editora-contrata-gestor-operacional-editora-de18297a",
+    "title": "Nova Comercial Ação da Cidadania contrata Gestor Operacional para a editora Vaga presencial em Rio de Janeiro (RJ) 27 novembro 2026",
+    "organization": "Nova Comercial Ação da Cidadania",
+    "url": "https://www.publishnews.com.br/emprego/acao-editora-contrata-gestor-operacional-editora/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/acao-editora-contrata-gestor-operacional-editora/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-cobogo-contrata-coordenacao-de-comunicacao-bbf90dbd",
+    "title": "Nova Comunicação Editora Cobogó contrata Coordenação de Comunicação Vaga híbrida em Rio de Janeiro (RJ). Faixa salarial: a combinar 26 novembro 2026",
+    "organization": "Nova Comunicação Editora Cobogó",
+    "url": "https://www.publishnews.com.br/emprego/editora-cobogo-contrata-coordenacao-de-comunicacao/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-cobogo-contrata-coordenacao-de-comunicacao/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-ibrap-educacao-contrata-vendedor-a5f79ad4",
+    "title": "Nova Comercial IBRAP EDUCAÇÃO contrata VENDEDOR Vaga presencial em São Paulo (SP) 23 novembro 2026",
+    "organization": "Nova Comercial IBRAP EDUCAÇÃO",
+    "url": "https://www.publishnews.com.br/emprego/ibrap-educacao-contrata-vendedor/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/ibrap-educacao-contrata-vendedor/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-wmf-martins-fontes-contrata-auxiliar-de-logistica-bc3c5c01",
+    "title": "Comercial Editora WMF Martins Fontes contrata Auxiliar de Logística Vaga presencial em SAO PAULO (SP). Faixa salarial: R$ 2.112,00 5 novembro 2026",
+    "organization": "Comercial Editora WMF Martins Fontes",
+    "url": "https://www.publishnews.com.br/emprego/editora-wmf-martins-fontes-contrata-auxiliar-de-logistica/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-wmf-martins-fontes-contrata-auxiliar-de-logistica/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-parabola-editorial-contrata-auxiliar-de-logistica-fde24327",
+    "title": "Administrativo Parábola Editorial contrata Auxiliar de logística Vaga presencial em São Paulo (SP). Faixa salarial: de 2.500 a 3.000,00 30 outubro 2026",
+    "organization": "Administrativo Parábola Editorial",
+    "url": "https://www.publishnews.com.br/emprego/parabola-editorial-contrata-auxiliar-de-logistica/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/parabola-editorial-contrata-auxiliar-de-logistica/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-vitrola-livraria-contrata-livreiro-estagio-e-profissionais-6-3240b5f5",
+    "title": "Comercial Vitrola Livraria contrata Livreiro, Estágio e Profissionais 60+ Vaga presencial em São Paulo (SP). Faixa salarial: A combinar 28 outubro 2026",
+    "organization": "Comercial Vitrola Livraria",
+    "url": "https://www.publishnews.com.br/emprego/vitrola-livraria-contrata-livreiro-estagio-e-profissionais-60/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/vitrola-livraria-contrata-livreiro-estagio-e-profissionais-60/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-grupo-editorial-alta-books-contrata-assistente-comercial-380fa9a8",
+    "title": "Comercial Grupo Editorial Alta Books contrata Assistente Comercial Vaga presencial em São Paulo (SP). Faixa salarial: A combinar 27 outubro 2026",
+    "organization": "Comercial Grupo Editorial Alta Books",
+    "url": "https://www.publishnews.com.br/emprego/grupo-editorial-alta-books-contrata-assistente-comercial/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/grupo-editorial-alta-books-contrata-assistente-comercial/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-booknando-livros-ltda-contrata-executivo-comercial-b2b-af47516b",
+    "title": "Comercial Booknando Livros Ltda contrata Executivo comercial B2B Vaga remota. Faixa salarial: Fixo + variável, a combinar 27 outubro 2026",
+    "organization": "Comercial Booknando Livros Ltda",
+    "url": "https://www.publishnews.com.br/emprego/booknando-livros-ltda-contrata-executivo-comercial-b2b/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/booknando-livros-ltda-contrata-executivo-comercial-b2b/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-manole-contrata-estagio-em-design-editorial-c86d9a5f",
+    "title": "Editorial Manole contrata Estágio em design editorial Vaga híbrida em Barueri (SP) 24 outubro 2026",
+    "organization": "Editorial Manole",
+    "url": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-design-editorial/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-design-editorial/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-recriar-contrata-assistente-de-operacoes-editoriais--9d873566",
+    "title": "Administrativo Editora Recriar contrata Assistente de Operações Editoriais e E-commerce Vaga remota. Faixa salarial: R$3.000,00 23 outubro 2026",
+    "organization": "Administrativo Editora Recriar",
+    "url": "https://www.publishnews.com.br/emprego/editora-recriar-contrata-assistente-de-operacoes-editoriais-e-e-commerce/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-recriar-contrata-assistente-de-operacoes-editoriais-e-e-commerce/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-disal-busca-auxiliar-de-logistica-eb35fdca",
+    "title": "Administrativo Disal busca auxiliar de logística Jr. Disal busca auxiliar de logística Jr. para trabalhar presencialmente em São Paulo 20 outubro 2026",
+    "organization": "Administrativo Disal",
+    "url": "https://www.publishnews.com.br/emprego/disal-busca-auxiliar-de-logistica/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/disal-busca-auxiliar-de-logistica/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-manole-contrata-analista-efd89a8c",
+    "title": "Editorial Manole contrata analista de direitos autorais Manole contrata profissional para o cargo de analista de direitos autorais. Posto é para trabalhar em Barueri (SP) 20 outubro 2026",
+    "organization": "Editorial Manole",
+    "url": "https://www.publishnews.com.br/emprego/manole-contrata-analista/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-analista/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-online-abre-vaga-de-estagio-de-diagramacao-1826-0e5dafe0",
+    "title": "Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026",
+    "organization": "Estágios Editora Online",
+    "url": "https://www.publishnews.com.br/emprego/editora-online-abre-vaga-de-estagio-de-diagramacao-1826/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-online-abre-vaga-de-estagio-de-diagramacao-1826/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-foco-contrata-estagiario-1825-8cf7bf77",
+    "title": "Estágios Editora Foco contrata estagiário Entre os requisitos estão domínio das normas da ANBT e possuir interesse pela área jurídica 5 outubro 2026",
+    "organization": "Estágios Editora Foco",
+    "url": "https://www.publishnews.com.br/emprego/editora-foco-contrata-estagiario-1825/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-foco-contrata-estagiario-1825/",
+    "compatibilityScore": 3.5,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0,5) — relação com: norma."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-escala-busca-estagiario-de-producao-grafica-1799-4af442e7",
+    "title": "Estágios Editora Escala busca estagiário de produção gráfica Requisitos da vaga envolvem possuir conhecimento básico em Adobe InDesign, Photoshop e Illustrator e noções de diagramação, composição visual e… 3 agosto 2026",
+    "organization": "Estágios Editora Escala",
+    "url": "https://www.publishnews.com.br/emprego/editora-escala-busca-estagiario-de-producao-grafica-1799/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-escala-busca-estagiario-de-producao-grafica-1799/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-harpercollins-brasil-contrata-estagiario-comercial-1759-ea55ee4f",
+    "title": "Estágios HarperCollins Brasil contrata estagiário comercial Entre os requisitos para se candidatar estão ter conhecimento em sistemas ERP e estar cursando graduação em Administração, Marketing, Economia,… 1 junho 2026",
+    "organization": "Estágios HarperCollins Brasil",
+    "url": "https://www.publishnews.com.br/emprego/harpercollins-brasil-contrata-estagiario-comercial-1759/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/harpercollins-brasil-contrata-estagiario-comercial-1759/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-dialetica-procura-estagiario-de-e-books-e-audiolivro-90b08c08",
+    "title": "Estágios Editora Dialética procura estagiário de e-books e audiolivros A pessoa será responsável por gerenciar e validar a qualidade dos e-books da editora e operacionalizar o cadastro de obras na plataforma Bookwire. 26 maio 2026",
+    "organization": "Estágios Editora Dialética",
+    "url": "https://www.publishnews.com.br/emprego/editora-dialetica-procura-estagiario-de-e-books-e-audiolivros-1755/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-dialetica-procura-estagiario-de-e-books-e-audiolivros-1755/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-harpercollins-brasil-esta-em-busca-de-alguem-para-o-cargo-de-19d15c53",
+    "title": "Estágios HarperCollins Brasil está em busca de alguém para o cargo de Estágio CAR e Tesouraria Funções diárias da vaga envolvem apoiar a conferência de documentação, atualização cadastral e suporte nas análises de crédito. 3 março 2026",
+    "organization": "Estágios HarperCollins Brasil está em",
+    "url": "https://www.publishnews.com.br/emprego/harpercollins-brasil-esta-em-busca-de-alguem-para-o-cargo-de-estagio-car-e-tesouraria-1705/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/harpercollins-brasil-esta-em-busca-de-alguem-para-o-cargo-de-estagio-car-e-tesouraria-1705/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-thieme-revinter-contrata-estagiario-de-producao-1604-f05034c4",
+    "title": "Estágios Thieme Revinter contrata estagiário de produção Entre as funções da pessoa contratada estão auxiliar no processo de produção de artigos, além de escrever relatórios e gerenciar cronograma de… 17 setembro 2025",
+    "organization": "Estágios Thieme Revinter",
+    "url": "https://www.publishnews.com.br/emprego/thieme-revinter-contrata-estagiario-de-producao-1604/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/thieme-revinter-contrata-estagiario-de-producao-1604/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-livraria-tecnica-ofitexto-procura-por-estagiario-1592-787457a8",
+    "title": "Estágios Livraria Técnica Ofitexto procura por estagiário Pessoa ficará responsável por auxiliar na expedição e atendimento e deve estar cursando faculdade de administração, logística ou compatível. 4 setembro 2025",
+    "organization": "Estágios Livraria Técnica Ofitexto",
+    "url": "https://www.publishnews.com.br/emprego/livraria-tecnica-ofitexto-procura-por-estagiario-1592/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/livraria-tecnica-ofitexto-procura-por-estagiario-1592/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-harpercollins-abre-vaga-de-estagio-comercial-1579-5df4b4eb",
+    "title": "Estágios HarperCollins abre vaga de estágio comercial Editora procura por estagiário(a) para apoiar a área Comercial, contribuindo com análises, acompanhamento de pedidos e suporte às estratégias de… 4 agosto 2025",
+    "organization": "Estágios HarperCollins",
+    "url": "https://www.publishnews.com.br/emprego/harpercollins-abre-vaga-de-estagio-comercial-1579/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/harpercollins-abre-vaga-de-estagio-comercial-1579/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-record-abre-vaga-de-estagio-comercial-sp-1559-c4119e28",
+    "title": "Estágios Record abre vaga de estágio comercial SP É preciso cursar Administração, Economia e Ciências Contábeis 2 julho 2025",
+    "organization": "Estágios Record",
+    "url": "https://www.publishnews.com.br/emprego/record-abre-vaga-de-estagio-comercial-sp-1559/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/record-abre-vaga-de-estagio-comercial-sp-1559/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-editora-escala-abre-vaga-de-estagio-financeiro-1551-2a1f890e",
+    "title": "Estágios Editora Escala abre vaga de estágio financeiro Funções do cargo incluem dar apoio nas tarefas administrativas e financeiras 26 junho 2025",
+    "organization": "Estágios Editora Escala",
+    "url": "https://www.publishnews.com.br/emprego/editora-escala-abre-vaga-de-estagio-financeiro-1551/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-escala-abre-vaga-de-estagio-financeiro-1551/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "publishnews-harpercollins-procura-por-estagiario-e-commerce-1535-fdf0a132",
+    "title": "Estágios HarperCollins procura por estagiário e-commerce É preciso graduação na área de Marketing, Administração ou afins 28 maio 2025",
+    "organization": "Estágios HarperCollins",
+    "url": "https://www.publishnews.com.br/emprego/harpercollins-procura-por-estagiario-e-commerce-1535/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-10",
+    "location": null,
+    "mode": "freelancer",
+    "salary": null,
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/harpercollins-procura-por-estagiario-e-commerce-1535/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — remoto (preferência declarada).",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
     "saved": false,
     "applied": false
   }

@@ -35,6 +35,7 @@ class CollectedItem:
     compatibility_score: float = 0.0  # 0.0 – 5.0 (ver processors/classify.py)
     compatibility_justification: list[str] = field(default_factory=list)
     skills_to_develop: list[str] = field(default_factory=list)
+    event_date: str | None = None  # AAAA-MM-DD inicial do evento, quando a fonte informa
 
     def to_dict(self) -> dict[str, Any]:
         d = asdict(self)

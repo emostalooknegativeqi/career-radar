@@ -1,10 +1,304 @@
 {
-  "lastUpdated": "2026-12-10T00:04:00Z",
-  "nextResearchSchedule": "2026-12-10T08:17:00-11:00",
-  "newJobs": 0,
-  "newSuggestedPosts": 0,
-  "newsRecent": [],
-  "eventsUpcoming": [],
-  "topCompatibilityOpportunities": [],
+  "lastUpdated": "2026-12-10T01:44:17.849356-03:00",
+  "nextResearchSchedule": "2026-12-10T08:17:00-03:00",
+  "newJobs": 36,
+  "newSuggestedPosts": 2,
+  "newsRecent": [
+    {
+      "id": "abralic-registros-fotogr-ficos-do-xx-congresso-i-98082c24",
+      "title": "Registros fotográficos do XX Congresso Internacional ABRALIC",
+      "source": "ABRALIC",
+      "url": "https://tinyurl.com/abralic2026",
+      "publishedDate": "2026-12-02",
+      "discoveredDate": "2026-12-10",
+      "summary": "As fotografias do XX Congresso Internacional ABRALIC – 40 anos depois: comparatismos, permanências e renovações, realizado entre os dias 9 e 13 de novembro de 2026, em Porto Alegre (RS), já estão disponíveis!",
+      "relevance": "média",
+      "saved": false
+    },
+    {
+      "id": "abralic-normas-para-envio-de-artigos-1433e471",
+      "title": "Normas para envio de artigos",
+      "source": "ABRALIC",
+      "url": "https://abralic.org.br/login/",
+      "publishedDate": "2026-11-23",
+      "discoveredDate": "2026-12-10",
+      "summary": "Os participantes do XX Congresso Internacional ABRALIC 2026 que apresentaram comunicações nos Simpósios Temáticos (STs) poderão submeter seus artigos referentes às apresentações para avaliação da comissão organizadora.",
+      "relevance": "média",
+      "saved": false
+    },
+    {
+      "id": "abralic-nota-de-pesar---paulo-s-rgio-nolasco-dos-4118119b",
+      "title": "NOTA DE PESAR - Paulo Sérgio Nolasco dos Santos",
+      "source": "ABRALIC",
+      "url": "https://abralic.org.br/?post=nota-de-pesar-paulo-sergio-nolasco-dos-santos",
+      "publishedDate": "2026-10-29",
+      "discoveredDate": "2026-12-10",
+      "summary": "A Associação Brasileira de Literatura Comparada (ABRALIC) recebe, com a mais profunda dor, a notícia do falecimento do professor Paulo Sérgio Nolasco dos Santos.",
+      "relevance": "média",
+      "saved": false
+    },
+    {
+      "id": "abralic-nota-de-esclarecimento-d2bfc020",
+      "title": "NOTA DE ESCLARECIMENTO",
+      "source": "ABRALIC",
+      "url": "https://abralic.org.br/?post=nota-de-esclarecimento",
+      "publishedDate": "2026-10-24",
+      "discoveredDate": "2026-12-10",
+      "summary": "A Associação Brasileira de Literatura Comparada (ABRALIC) vem a público esclarecer que suas decisões, manifestações e posicionamentos são expressos exclusivamente por meio de seu site oficial, abralic.org.br, e replicados em seus canais oficiais nas redes sociais.",
+      "relevance": "média",
+      "saved": false
+    },
+    {
+      "id": "abralic-lan-amento-de-livros-f4d5c4e8",
+      "title": "Lançamento de Livros",
+      "source": "ABRALIC",
+      "url": "https://abralic.org.br/inscricao/lancamento-de-livros/",
+      "publishedDate": "2026-10-19",
+      "discoveredDate": "2026-12-10",
+      "summary": "A Associação Brasileira de Literatura Comparada (ABRALIC) abre as inscrições para interessados em realizar lançamentos de livros no XX Congresso Internacional da ABRALIC, que acontecerá de 9 a 13 de novembro de 2026, em Porto Alegre.",
+      "relevance": "média",
+      "saved": false
+    }
+  ],
+  "eventsUpcoming": [
+    {
+      "id": "iic-calendario-de-eventos-marco-2026-e7c125ad",
+      "title": "Calendário de eventos – Dezembro 2026",
+      "source": "IIC São Paulo — Agenda",
+      "url": "https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/calendario-de-eventos-marco-2026/",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "eventDate": "2026-01-01",
+      "deadline": null,
+      "location": null,
+      "summary": "Confira a programação dos eventos do IIC do mês de dezembro",
+      "relevance": "alta",
+      "saved": false
+    },
+    {
+      "id": "iic-fotografia-territorios-do-sonhar-la-mostra-della-f-dc59b5a7",
+      "title": "Fotografia | Exposição “Territórios do Sonhar”, de Elena Givone, no Arsenal da Esperança",
+      "source": "IIC São Paulo — Agenda",
+      "url": "https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/fotografia-territorios-do-sonhar-la-mostra-della-fotografa-italiana-elena-givone-arriva-allarsenal-da-esperanca/",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "eventDate": "2026-10-12",
+      "deadline": null,
+      "location": null,
+      "summary": "O Arsenal da Esperança, em São Paulo, recebe a exposição “Territórios do Sonhar”, da fotógrafa e artista visual italiana Elena Givone, com curadoria de João Kulcsár. A mostra reúne imagens produzidas em diferentes partes do mundo, incluindo o Brasil, e propõe uma reflexão sobre a importância dos sonhos, da imaginação e da construção de novos […]",
+      "relevance": "alta",
+      "saved": false
+    },
+    {
+      "id": "iic-musica-hate-moss-brazil-tour-2026-2027-98b249ce",
+      "title": "Música | Hate Moss Brazil Tour 2026/2027",
+      "source": "IIC São Paulo — Agenda",
+      "url": "https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/musica-hate-moss-brazil-tour-2026-2027/",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "eventDate": "2026-11-04",
+      "deadline": null,
+      "location": null,
+      "summary": "O duo Hate Moss está de volta ao Brasil para uma nova turnê pela América do Sul, com apresentações entre novembro de 2026 e janeiro de 2027. Formado por Tina (Itália) e Ian (Brasil/Itália), o projeto transita entre a música experimental e a cena independente, construindo uma trajetória marcada por lançamentos autorais, colaborações e apresentações […]",
+      "relevance": "alta",
+      "saved": false
+    },
+    {
+      "id": "iic-artes-visuais-performance-jumala-de-matteo-melotto-50b1f111",
+      "title": "ARTES VISUAIS | Performance “Jumala” de Matteo Melotto",
+      "source": "IIC São Paulo — Agenda",
+      "url": "https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/artes-visuais-performance-jumala-de-matteo-melotto/",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "eventDate": "2026-12-11",
+      "deadline": null,
+      "location": null,
+      "summary": "Com o apoio institucional do Instituto Italiano de Cultura de São Paulo, o artista italiano Matteo Melotto apresenta, no dia 11 de dezembro, das 16h às 19h, a performance e instalação “JUMALA” no Centro Cultural São Paulo (CCSP). A obra integra a programação da 10ª edição da International Performance Art Exhibition, organizada pela associação artística […]",
+      "relevance": "alta",
+      "saved": false
+    },
+    {
+      "id": "iic-lingua-ii-edicao-do-curso-de-conversacao-italia-al-f51176ea",
+      "title": "Língua | II edição do curso de conversação: “Italia al femminile”",
+      "source": "IIC São Paulo — Agenda",
+      "url": "https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/lingua-ii-edicao-do-curso-de-conversacao-italia-al-femminile/",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "eventDate": "2027-01-11",
+      "deadline": null,
+      "location": null,
+      "summary": "Relançamos L’Italia al femminile 2, o nosso curso de conversação para estudantes a partir do nível A2 que desejam desenvolver suas competências linguísticas por meio de histórias, personagens e vozes femininas da cultura italiana. O percurso é organizado em 5 módulos, cada um inspirado em uma palavra-chave ligada ao universo interior, como curiosidade, imaginação, liberdade […]",
+      "relevance": "alta",
+      "saved": false
+    }
+  ],
+  "topCompatibilityOpportunities": [
+    {
+      "id": "manole-2026-10-26",
+      "title": "Estágio em Projetos Editoriais",
+      "organization": "Manole",
+      "url": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-projetos-editoriais/",
+      "category": "job",
+      "publishedDate": "2026-10-27",
+      "discoveredDate": "2026-12-09",
+      "location": "Barueri (SP)",
+      "mode": "hibrido",
+      "salary": "Não informado",
+      "requirements": [
+        "Formação em Letras ou áreas afins",
+        "Conhecimento em Excel",
+        "Inglês intermediário"
+      ],
+      "educationRequired": "Graduando em Letras (cursando)",
+      "deadline": "A confirmar no anúncio",
+      "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-projetos-editoriais/",
+      "compatibilityScore": 4.0,
+      "compatibilityJustification": [
+        "Função editorial (1) — Projetos editoriais alinhado ao objetivo principal.",
+        "Entrada (1) — Estágio aceita graduando em Letras.",
+        "Lugar (0,5) — Híbrido em Barueri, fora da capital; perde ponto por distância.",
+        "Prazo (0,5) — Anúncio de 27/10, mais de 30 dias em 10/12; ainda indicado como ativo em 09/12.",
+        "Ferramenta (1) — Excel é ferramenta dominante do titular (Pacote Office)."
+      ],
+      "skillsToDevelop": [
+        "Excel avançado para editoração",
+        "confirmação de vigência da vaga antes de se candidatar"
+      ],
+      "status": "nova",
+      "saved": false,
+      "applied": false
+    },
+    {
+      "id": "chave-mestra-2026-10-23",
+      "title": "Editor(a) Júnior",
+      "organization": "Chave Mestra",
+      "url": "https://www.publishnews.com.br/emprego/chave-mestra-contrata-editora-junior/",
+      "category": "job",
+      "publishedDate": "2026-10-23",
+      "discoveredDate": "2026-12-09",
+      "location": "Barueri (SP) — referência remota",
+      "mode": "remoto",
+      "salary": "Não informado",
+      "requirements": [
+        "Formação em Letras (anúncio pede formação concluída — verificar se aceita cursando)",
+        "Preparação de originais",
+        "Revisão e cotejo",
+        "Domínio de normas editoriais"
+      ],
+      "educationRequired": "Letras (formação completa solicitada; confirmar aceitação de cursando)",
+      "deadline": "A confirmar no anúncio",
+      "linkToApply": "https://www.publishnews.com.br/emprego/chave-mestra-contrata-editora-junior/",
+      "compatibilityScore": 3.5,
+      "compatibilityJustification": [
+        "Função (1) — Editorial puro: preparação, revisão, cotejo.",
+        "Entrada (0,5) — Júnior, mas anúncio pede formação em Letras; titular no 4º semestre.",
+        "Lugar (1) — Remoto.",
+        "Prazo (0,5) — 23/10, >30 dias em 10/12.",
+        "Ferramenta (0,5) — Tem prática com texto normatizado; falta vivência editorial formal."
+      ],
+      "skillsToDevelop": [
+        "Preparação de originais em ambiente de editora",
+        "cotejo e padronização editorial"
+      ],
+      "status": "nova",
+      "saved": true,
+      "applied": false
+    },
+    {
+      "id": "publishnews-editora-foco-contrata-estagiario-1825-8cf7bf77",
+      "title": "Estágios Editora Foco contrata estagiário Entre os requisitos estão domínio das normas da ANBT e possuir interesse pela área jurídica 5 outubro 2026",
+      "organization": "Estágios Editora Foco",
+      "url": "https://www.publishnews.com.br/emprego/editora-foco-contrata-estagiario-1825/",
+      "category": "job",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "location": null,
+      "mode": "freelancer",
+      "salary": null,
+      "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica 136 vagas publicadas em Estágios. Limpar filtros Estágios Editora Online abre vaga de estágio de diagramação É necessário ter noções de tipografia e conhecimento das ferramentas do Pacote Adobe 8 outubro 2026 Estágios Editora Foco contrata estagiário Entre os req",
+      "requirements": [],
+      "educationRequired": null,
+      "applicationDeadline": null,
+      "linkToApply": "https://www.publishnews.com.br/emprego/editora-foco-contrata-estagiario-1825/",
+      "compatibilityScore": 3.5,
+      "compatibilityJustification": [
+        "Função (1) — atividade editorial (revisão/preparação/produção).",
+        "Entrada (1) — estágio/júnior compatível com formação em curso.",
+        "Lugar (1) — remoto (preferência declarada).",
+        "Prazo (0) — data de publicação não informada pela fonte.",
+        "Ferramenta (0,5) — relação com: norma."
+      ],
+      "skillsToDevelop": [
+        "Confirmar vigência da vaga antes de se candidatar"
+      ],
+      "status": "nova",
+      "saved": false,
+      "applied": false
+    },
+    {
+      "id": "editora-online-2026-12-04",
+      "title": "Freelancer — Redator(a) de conteúdo",
+      "organization": "Editora Online",
+      "url": "https://www.publishnews.com.br/emprego/editora-online-contrata-vaga-freelancer-redatora-de-conteudo-cristao/",
+      "category": "job",
+      "publishedDate": "2026-12-04",
+      "discoveredDate": "2026-12-09",
+      "location": "Remoto — a combinar",
+      "mode": "freelancer",
+      "salary": "Não informado",
+      "requirements": [
+        "Redação de conteúdo (tema religioso conforme anúncio)",
+        "Produção contínua"
+      ],
+      "educationRequired": "Não especificada",
+      "deadline": "Freelancer contínuo — a confirmar",
+      "linkToApply": "https://www.publishnews.com.br/emprego/editora-online-contrata-vaga-freelancer-redatora-de-conteudo-cristao/",
+      "compatibilityScore": 3.0,
+      "compatibilityJustification": [
+        "Função (0,5) — Redação, mas tema religioso fora do repertório declarado.",
+        "Entrada (1) — Freelancer aberto.",
+        "Lugar (1) — Remoto.",
+        "Prazo (1) — 04/12, recém-publicada.",
+        "Ferramenta (0,5) — Tem escrita premiada; tema exige repertório específico."
+      ],
+      "skillsToDevelop": [
+        "Repertório de conteúdo religioso (se avaliar como pertinente)"
+      ],
+      "status": "nova",
+      "saved": false,
+      "applied": false
+    },
+    {
+      "id": "publishnews-carochinha-editora-contrata-advogadoa-2b948161",
+      "title": "Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026",
+      "organization": "Nova Administrativo Carochinha Editora",
+      "url": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
+      "category": "job",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-10",
+      "location": "São Paulo (SP)",
+      "mode": "presencial",
+      "salary": "R$ 2.112,00",
+      "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
+      "requirements": [],
+      "educationRequired": null,
+      "applicationDeadline": null,
+      "linkToApply": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
+      "compatibilityScore": 3.0,
+      "compatibilityJustification": [
+        "Função (1) — atividade editorial (revisão/preparação/produção).",
+        "Entrada (1) — estágio/júnior compatível com formação em curso.",
+        "Lugar (1) — presencial em São Paulo capital.",
+        "Prazo (0) — data de publicação não informada pela fonte.",
+        "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+      ],
+      "skillsToDevelop": [
+        "Confirmar vigência da vaga antes de se candidatar"
+      ],
+      "status": "nova",
+      "saved": false,
+      "applied": false
+    }
+  ],
   "favorites": []
 }

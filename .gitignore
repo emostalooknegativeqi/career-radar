@@ -29,6 +29,9 @@ venv/
 Thumbs.db
 *.log
 
+# Backups locais pré-alteração (não versionar)
+backups/
+
 # Nunca versionar segredos locais
 *token*.json
 *.pem

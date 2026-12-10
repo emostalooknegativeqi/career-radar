@@ -13,10 +13,10 @@ import kotlinx.serialization.SerialName
 @Entity(tableName = "posts")
 data class Post(
     @PrimaryKey val id: String,
-    val title: String,
-    @SerialName("fullText") val fullText: String,
-    val theme: String,
-    @SerialName("createdDate") val createdDate: String,
+    val title: String = "",
+    @SerialName("fullText") val fullText: String = "",
+    val theme: String = "",
+    @SerialName("createdDate") val createdDate: String = "",
     @SerialName("centralArgument") val centralArgument: String? = null,
     @SerialName("sources") val sources: List<PostSource> = emptyList(),
     val hashtags: List<String> = emptyList(),
@@ -27,7 +27,7 @@ data class Post(
 
 @Serializable
 data class PostSource(
-    val title: String,
-    val url: String,
+    val title: String = "",
+    val url: String = "",
     val date: String? = null
 )

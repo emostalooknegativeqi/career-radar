@@ -31,21 +31,23 @@ jobs:
 
       - name: Aceitar licenças e instalar pacotes
         run: |
-          yes | sdkmanager --licenses || true
-          sdkmanager "platforms;android-35" "build-tools;35.0.0" || true
+          for i in $(seq 1 30); do echo y; done > /tmp/licenses.txt
+          sdkmanager --licenses < /tmp/licenses.txt
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
-      - name: Copiar wrapper (se existir) / gerar
+      - name: Verificar o Gradle Wrapper versionado
         working-directory: android
         run: |
-          if [ ! -f gradlew ]; then
-            gradle wrapper --gradle-version 8.9 || true
-          fi
-          chmod +x gradlew || true
+          test -f gradlew
+          test -f gradlew.bat
+          test -f gradle/wrapper/gradle-wrapper.jar
+          chmod +x gradlew
           ls -la
+          ls -la gradle/wrapper/
 
       - name: Testes unitários
         working-directory: android
-        run: ./gradlew :app:testDebugUnitTest --stacktrace || true
+        run: ./gradlew :app:testDebugUnitTest --stacktrace
 
       - name: Compilar APK debug
         working-directory: android

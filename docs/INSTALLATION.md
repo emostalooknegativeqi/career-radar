@@ -19,9 +19,21 @@ Nenhum serviço pago é necessário. Sem Firebase, sem Supabase, sem servidor co
 
 ### Opção B — Compilar localmente
 
+Pré-requisitos locais: **JDK 17** e **Android SDK** (plataforma 35 + build-tools 35),
+ou o Android Studio, que fornece os dois. Na primeira compilação local, crie
+`android/local.properties` (não versionado) apontando para o SDK:
+
+```properties
+sdk.dir=C:\\Users\\SEU_USUARIO\\AppData\\Local\\Android\\Sdk
+```
+
+O Gradle Wrapper está **versionado** (`android/gradlew.bat` +
+`android/gradle/wrapper/gradle-wrapper.jar`, Gradle 8.14.3 — compatível com
+AGP 8.13 e JDK 17), então não é preciso instalar o Gradle à parte:
+
 ```powershell
-cd android
-.\gradlew.bat :app:assembleDebug
+cd C:\Users\kamik\Documents\career-radar\android
+.\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
 ```
 
 O APK fica em `app/build/outputs/apk/debug/app-debug.apk`.
@@ -34,7 +46,7 @@ O APK fica em `app/build/outputs/apk/debug/app-debug.apk`.
 
 > Android pode mostrar aviso sobre app sem Play Protect — é esperado para APK debug fora da loja. Revise o desenvolvedor (você mesmo) antes de instalar.
 
-## 4. Primeira configuração01
+## 4. Primeira configuração
 
 Na tela inicial, preencha:
 
@@ -56,6 +68,8 @@ Toque em **Salvar configuração**. O token vai para o Android Keystore deste ap
 ## 6. Atualizações
 
 Repita o passo 2 (novo artefato) e instale por cima. Favoritos e candidaturas ficam no Room e não são apagados por uma atualização normal.
+
+> **Sobre o APK via GitHub Actions:** o artefato só é produzido quando o código está no repositório remoto. O agente de desenvolvimento **não faz push** — quem empurra a branch `main` ao GitHub é o titular, manualmente. Depois do push (ou de um dispatch manual pelo navegador), **Actions → Android Build** roda os testes unitários e gera `career-radar-debug`. Sem o push, a opção B acima é o caminho para o APK local.
 
 ## 7. Problemas comuns
 

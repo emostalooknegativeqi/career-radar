@@ -1,25 +1,27 @@
 package com.careeradar.model
 
-import kotlinx.serialization.Serializable
-
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import java.time.LocalDate
 
 /**
  * Representa uma oportunidade profissional (vaga, estágio etc.).
- * Os dados vêm de data/opportunities/*.json no repositório e são persistidos em Room.
+ * Os dados vêm de data/opportunities (JSON) no repositório e são persistidos em Room.
+ * Campos que o backend pode emitir como null (ex.: organização não extraída do
+ * anúncio, data de publicação não informada) são anuláveis aqui — nunca inventar valor.
  */
 @Serializable
 @Entity(tableName = "opportunities")
 data class Opportunity(
     @PrimaryKey val id: String,
-    val title: String,
-    val organization: String,
-    val url: String,
+    val title: String = "",
+    val organization: String? = null,
+    val url: String = "",
     @SerialName("category") val category: String = "job",
-    @SerialName("publishedDate") val publishedDate: String,
-    @SerialName("discoveredDate") val discoveredDate: String,
+    @SerialName("publishedDate") val publishedDate: String? = null,
+    @SerialName("discoveredDate") val discoveredDate: String? = null,
     val location: String? = null,
     val mode: String? = null, // remoto, presencial, híbrido, freelancer
     val salary: String? = null,
@@ -36,18 +38,23 @@ data class Opportunity(
     var applied: Boolean = false
 ) {
     /**
-     * Indica se a vaga é considerada nova (descoberta nas últimas 7 dias ou ainda não vista).
-     * Mantém data de descoberta distinta da data de publicação.
+     * "Nova" = descoberta nos últimos 7 dias em relação à data de referência
+     * (padrão: hoje), e não expirada/indisponível. Data de publicação é outra
+     * coisa: é a de descoberta que marca a novidade no radar.
      */
     fun isNew(referenceDate: String? = null): Boolean {
         if (status == "expirada" || status == "indisponível") return false
-        // Simplificação: vagas descobertas hoje ou ontem são "novas"
-        // TODO: cálculo real com datas ISO
-        return discoveredDate == referenceDate || true // placeholder: tratamos como nova até sincronização marcar lida
+        val discovered = discoveredDate?.let {
+            try { LocalDate.parse(it) } catch (e: Exception) { null }
+        } ?: return false
+        val reference = referenceDate?.let {
+            try { LocalDate.parse(it) } catch (e: Exception) { null }
+        } ?: LocalDate.now()
+        return !discovered.isBefore(reference.minusDays(7)) && !discovered.isAfter(reference)
     }
 }
 
 @Serializable
 data class OpportunityListResponse(
-    val opportunities: List<Opportunity>
+    val opportunities: List<Opportunity> = emptyList()
 )

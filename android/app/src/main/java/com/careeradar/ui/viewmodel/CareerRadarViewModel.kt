@@ -82,13 +82,16 @@ class CareerRadarViewModel(application: Application) : AndroidViewModel(applicat
             val result = repository.syncFromGitHub()
             result.fold(
                 onSuccess = {
-                    // Atualiza metadados de última atualização (aproximação local)
+                    // Metadados reais de data/latest.json (quando o sync os baixou).
+                    val info = repository.latestInfo.value
                     _uiState.update {
                         it.copy(
                             syncState = SyncState.Idle,
                             isLoading = false,
-                            lastUpdated = "Agora há pouco",
-                            nextResearch = nextResearchText()
+                            lastUpdated = info?.lastUpdated?.let { iso -> formatIsoDateTime(iso) } ?: "Agora há pouco",
+                            nextResearch = info?.nextResearchSchedule?.let { iso ->
+                                "Próxima pesquisa programada: ${formatIsoDateTime(iso)} (São Paulo)"
+                            } ?: nextResearchText()
                         )
                     }
                 },
@@ -153,7 +156,15 @@ class CareerRadarViewModel(application: Application) : AndroidViewModel(applicat
                     // Busca novos dados após confirmação
                     val syncResult = repository.syncFromGitHub()
                     syncResult.onSuccess {
-                        _uiState.update { it.copy(lastUpdated = "Agora há pouco", nextResearch = nextResearchText()) }
+                        val info = repository.latestInfo.value
+                        _uiState.update {
+                            it.copy(
+                                lastUpdated = info?.lastUpdated?.let { iso -> formatIsoDateTime(iso) } ?: "Agora há pouco",
+                                nextResearch = info?.nextResearchSchedule?.let { iso ->
+                                    "Próxima pesquisa programada: ${formatIsoDateTime(iso)} (São Paulo)"
+                                } ?: nextResearchText()
+                            )
+                        }
                     }
                 } else {
                     _uiState.update {
@@ -190,6 +201,12 @@ class CareerRadarViewModel(application: Application) : AndroidViewModel(applicat
         // Regra do workflow: diário 08h17 America/Sao_Paulo.
         // Exibição informativa; o valor autoritativo vem de data/latest.json quando sincronizado.
         return "Próxima pesquisa programada: hoje às 08h17 (horário de São Paulo)"
+    }
+
+    /** "2026-12-10T08:17:00-03:00" -> "10/12/2026 às 08:17". Entrada inesperada volta como está. */
+    private fun formatIsoDateTime(iso: String): String {
+        if (iso.length < 16 || iso[4] != '-' || iso[10] != 'T') return iso
+        return "${iso.substring(8, 10)}/${iso.substring(5, 7)}/${iso.substring(0, 4)} às ${iso.substring(11, 16)}"
     }
 
     private fun friendlyError(e: Throwable): String {

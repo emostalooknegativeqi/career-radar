@@ -96,7 +96,7 @@ fun JobsScreen(vm: CareerRadarViewModel) {
             title = { Text(opp.title) },
             text = {
                 Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("${opp.organization} • ${opp.location ?: "Local não informado"} • ${opp.mode ?: ""}")
+                    Text("${opp.organization ?: "Organização não informada"} • ${opp.location ?: "Local não informado"} • ${opp.mode ?: ""}")
                     Text("Publicada em ${opp.publishedDate} • Descoberta em ${opp.discoveredDate}", style = MaterialTheme.typography.bodySmall)
                     opp.salary?.let { Text("Remuneração: $it") }
                     opp.description?.let { Text(it) }
@@ -133,7 +133,7 @@ fun OpportunityCard(opp: Opportunity, vm: CareerRadarViewModel, onClick: () -> U
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text(opp.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                    Text(opp.organization, style = MaterialTheme.typography.bodyMedium)
+                    Text(opp.organization ?: "Organização não informada", style = MaterialTheme.typography.bodyMedium)
                 }
                 // Compatibilidade como selo textual explícito
                 val label = when {

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-10",
+  "researchExecuted": false,
+  "newJobsFound": 0,
+  "newNewsFound": 0,
+  "newEventsFound": 0,
+  "newPostsSuggested": 0,
+  "notes": "Estrutura inicial. Os dados históricos anteriores estão em reports/ e networking/opportunities.md."
+}

@@ -1,0 +1,35 @@
+# Career Radar — ignore (Android + Python + GitHub Actions)
+
+# Android / Gradle
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Kotlin / IDE
+.idea/
+*.iml
+.vscode/
+.kotlin/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Nunca versionar segredos locais
+*token*.json
+*.pem
+.env

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-12-10-revisar-nao-e-corrigir",
+    "title": "Revisar não é corrigir",
+    "fullText": "Revisar não é corrigir. Corrigir é voltar o texto para a forma prevista. Revisar é ler o que ele faz com o leitor.\n\nNa secretaria do Cervantes eu reviso e-mails bilíngues todos os dias. Não é glamour editorial, é rotina: conferência de norma, de referência, de tom. O texto sai claro porque alguém leu duas vezes. É esse o trabalho que me interessa na edição: o livro como resultado de leitura atenta, não como depósito de palavra certa.\n\nQuem prepara um original aprende rápido que norma sem leitura vira ruído. E leitura sem norma vira conversa. O ofício é segurar os dois ao mesmo tempo.",
+    "theme": "Ofício editorial",
+    "createdDate": "2026-12-10",
+    "centralArgument": "Revisão é leitura prolongada, não caça ao erro; o ofício editorial segura norma e leitura ao mesmo tempo.",
+    "sources": [
+      {
+        "title": "PublishNews — oportunidade verificada (Chave Mestra, 23/10/2026)",
+        "url": "https://www.publishnews.com.br/emprego/chave-mestra-contrata-editora-junior/",
+        "date": "2026-12-09"
+      }
+    ],
+    "hashtags": ["#MercadoEditorial", "#RevisãoDeTextos"],
+    "status": "rascunho",
+    "saved": true,
+    "publishedManually": false
+  },
+  {
+    "id": "2026-12-15-terza-rima-dante",
+    "title": "Terza rima e Dante",
+    "fullText": "Dante inventou uma forma que obriga o leitor a não parar. A terza rima encadeia o fim no começo: ABA, BCB, CDC. Cada terço abre o seguinte. É uma engenharia de leitura, não um enfeite.\n\nVoltei ao Inferno com uma pergunta simples: o que acontece com um texto quando a forma não permite descanso? Em português, a cadeia se sustenta, mas perde a trava sonora do italiano. A tradução escolhe entre ritmo e precisão — e quase sempre paga um dos dois.\n\nAinda não li a Comédia inteira em italiano. Leio com apoio, e escrevo sabendo disso. Mas a estrutura já me ensina algo sobre edição: forma é instrução de leitura.",
+    "theme": "Literatura italiana",
+    "createdDate": "2026-12-15",
+    "centralArgument": "A terza rima é uma instrução de leitura; traduzir é negociar entre ritmo e precisão sem fingir domínio do italiano.",
+    "sources": [
+      {
+        "title": "Programa do curso — Literatura italiana (FFLCH-USP)",
+        "url": "https://fflch.usp.br/",
+        "date": "2026-12-09"
+      }
+    ],
+    "hashtags": ["#LiteraturaComparada", "#Dante"],
+    "status": "revisao",
+    "saved": true,
+    "publishedManually": false
+  }
+]

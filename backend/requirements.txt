@@ -1,0 +1,10 @@
+# Career Radar — backend de coleta (GitHub Actions)
+# Sem APIs pagas. Apenas fontes públicas (RSS/Atom e páginas oficiais).
+
+requests>=2.32.0
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+feedparser>=6.0.11
+
+# Testes
+pytest>=8.0.0

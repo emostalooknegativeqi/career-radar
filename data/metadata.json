@@ -1,0 +1,12 @@
+{
+  "repoOwner": "Cauã Santana de Souza",
+  "repoName": "LinkedIn Manager",
+  "branch": "main",
+  "workflowName": "daily-research",
+  "tokenSecret": null,
+  "permissions": {
+    "contentsRead": true,
+    "actionsWrite": true
+  },
+  "createdAt": "2026-12-10T00:04:00Z"
+}

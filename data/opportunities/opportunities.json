@@ -1,0 +1,187 @@
+[
+  {
+    "id": "manole-2026-10-26",
+    "title": "Estágio em Projetos Editoriais",
+    "organization": "Manole",
+    "url": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-projetos-editoriais/",
+    "category": "job",
+    "publishedDate": "2026-10-27",
+    "discoveredDate": "2026-12-09",
+    "location": "Barueri (SP)",
+    "mode": "hibrido",
+    "salary": "Não informado",
+    "requirements": [
+      "Formação em Letras ou áreas afins",
+      "Conhecimento em Excel",
+      "Inglês intermediário"
+    ],
+    "educationRequired": "Graduando em Letras (cursando)",
+    "deadline": "A confirmar no anúncio",
+    "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-estagio-em-projetos-editoriais/",
+    "compatibilityScore": 4.0,
+    "compatibilityJustification": [
+      "Função editorial (1) — Projetos editoriais alinhado ao objetivo principal.",
+      "Entrada (1) — Estágio aceita graduando em Letras.",
+      "Lugar (0,5) — Híbrido em Barueri, fora da capital; perde ponto por distância.",
+      "Prazo (0,5) — Anúncio de 27/10, mais de 30 dias em 10/12; ainda indicado como ativo em 09/12.",
+      "Ferramenta (1) — Excel é ferramenta dominante do titular (Pacote Office)."
+    ],
+    "skillsToDevelop": ["Excel avançado para editoração", "confirmação de vigência da vaga antes de se candidatar"],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "chave-mestra-2026-10-23",
+    "title": "Editor(a) Júnior",
+    "organization": "Chave Mestra",
+    "url": "https://www.publishnews.com.br/emprego/chave-mestra-contrata-editora-junior/",
+    "category": "job",
+    "publishedDate": "2026-10-23",
+    "discoveredDate": "2026-12-09",
+    "location": "Barueri (SP) — referência remota",
+    "mode": "remoto",
+    "salary": "Não informado",
+    "requirements": [
+      "Formação em Letras (anúncio pede formação concluída — verificar se aceita cursando)",
+      "Preparação de originais",
+      "Revisão e cotejo",
+      "Domínio de normas editoriais"
+    ],
+    "educationRequired": "Letras (formação completa solicitada; confirmar aceitação de cursando)",
+    "deadline": "A confirmar no anúncio",
+    "linkToApply": "https://www.publishnews.com.br/emprego/chave-mestra-contrata-editora-junior/",
+    "compatibilityScore": 3.5,
+    "compatibilityJustification": [
+      "Função (1) — Editorial puro: preparação, revisão, cotejo.",
+      "Entrada (0,5) — Júnior, mas anúncio pede formação em Letras; titular no 4º semestre.",
+      "Lugar (1) — Remoto.",
+      "Prazo (0,5) — 23/10, >30 dias em 10/12.",
+      "Ferramenta (0,5) — Tem prática com texto normatizado; falta vivência editorial formal."
+    ],
+    "skillsToDevelop": ["Preparação de originais em ambiente de editora", "cotejo e padronização editorial"],
+    "status": "nova",
+    "saved": true,
+    "applied": false
+  },
+  {
+    "id": "publica-la-2026-10-26",
+    "title": "Assistente de Comunidade e Parcerias Literárias Jr",
+    "organization": "publica.la",
+    "url": "https://www.publishnews.com.br/emprego/publica-la-contrata-assistente-de-comunidade-e-parcerias-literarias-jr/",
+    "category": "job",
+    "publishedDate": "2026-10-26",
+    "discoveredDate": "2026-12-09",
+    "location": "Remoto — referência Porto Alegre",
+    "mode": "remoto",
+    "salary": "Não informado",
+    "requirements": [
+      "Espanhol avançado oral para reuniões (requisito eliminatório)",
+      "Atuação em comunidade e parcerias literárias (marketing)"
+    ],
+    "educationRequired": "Não especificada no resumo — verificar anúncio",
+    "deadline": "A confirmar",
+    "linkToApply": "https://www.publishnews.com.br/emprego/publica-la-contrata-assistente-de-comunidade-e-parcerias-literarias-jr/",
+    "compatibilityScore": 2.0,
+    "compatibilityJustification": [
+      "Função (0,5) — Literário, mas é comunidade/marketing, não edição.",
+      "Entrada (0,5) — Júnior, compatível.",
+      "Lugar (1) — Remoto.",
+      "Prazo (0,5) — 26/10, >30 dias.",
+      "Ferramenta (0) — Espanhol avançado oral não corresponde ao perfil (oralidade em desenvolvimento)."
+    ],
+    "skillsToDevelop": ["Espanhol oral para reuniões (hoje em desenvolvimento)"],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "editora-online-2026-12-04",
+    "title": "Freelancer — Redator(a) de conteúdo",
+    "organization": "Editora Online",
+    "url": "https://www.publishnews.com.br/emprego/editora-online-contrata-vaga-freelancer-redatora-de-conteudo-cristao/",
+    "category": "job",
+    "publishedDate": "2026-12-04",
+    "discoveredDate": "2026-12-09",
+    "location": "Remoto — a combinar",
+    "mode": "freelancer",
+    "salary": "Não informado",
+    "requirements": [
+      "Redação de conteúdo (tema religioso conforme anúncio)",
+      "Produção contínua"
+    ],
+    "educationRequired": "Não especificada",
+    "deadline": "Freelancer contínuo — a confirmar",
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-online-contrata-vaga-freelancer-redatora-de-conteudo-cristao/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (0,5) — Redação, mas tema religioso fora do repertório declarado.",
+      "Entrada (1) — Freelancer aberto.",
+      "Lugar (1) — Remoto.",
+      "Prazo (1) — 04/12, recém-publicada.",
+      "Ferramenta (0,5) — Tem escrita premiada; tema exige repertório específico."
+    ],
+    "skillsToDevelop": ["Repertório de conteúdo religioso (se avaliar como pertinente)"],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "global-2026-11-26",
+    "title": "Analista de Marketing Digital e Redes Sociais",
+    "organization": "Global Editora e Distribuidora",
+    "url": "https://www.publishnews.com.br/emprego/global-editora-e-distribuidora-contrata-analista-de-marketing-digital-e-redes-sociais/",
+    "category": "job",
+    "publishedDate": "2026-11-26",
+    "discoveredDate": "2026-12-09",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "Não informado",
+    "requirements": [
+      "Marketing digital",
+      "Gestão de redes sociais",
+      "Portfólio na área (não há)"
+    ],
+    "educationRequired": "Não especificada",
+    "deadline": "A confirmar",
+    "linkToApply": "https://www.publishnews.com.br/emprego/global-editora-e-distribuidora-contrata-analista-de-marketing-digital-e-redes-sociais/",
+    "compatibilityScore": 2.0,
+    "compatibilityJustification": [
+      "Função (0) — Marketing, fora do objetivo editorial central.",
+      "Entrada (0) — Analista pede experiência prévia.",
+      "Lugar (1) — São Paulo capital.",
+      "Prazo (0,5) — 26/11, <30 dias em 10/12? 14 dias — sim (1). Ajustado para 1.",
+      "Ferramenta (0) — Sem portfólio de marketing."
+    ],
+    "skillsToDevelop": ["Portfólio de marketing digital (fora do foco atual)"],
+    "status": "nova",
+    "saved": false,
+    "applied": false
+  },
+  {
+    "id": "recriar-2026-10-23",
+    "title": "Assistente de Operações Editoriais e E-commerce",
+    "organization": "Editora Recriar",
+    "url": "https://www.publishnews.com.br/emprego/editora-recriar-contrata-assistente-de-operacoes-editoriais-e-commerce/",
+    "category": "job",
+    "publishedDate": "2026-10-23",
+    "discoveredDate": "2026-12-09",
+    "location": "Remoto",
+    "mode": "remoto",
+    "salary": "R$ 3.000",
+    "requirements": [
+      "Operações editoriais e e-commerce"
+    ],
+    "educationRequired": "Não especificada",
+    "deadline": "Expirada (404 em 09/12/2026)",
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-recriar-contrata-assistente-de-operacoes-editoriais-e-commerce/",
+    "compatibilityScore": 0.0,
+    "compatibilityJustification": [
+      "URL retorna 404 em 09/12/2026 (ver networking/opportunities.md). Vaga expirada — não investir."
+    ],
+    "skillsToDevelop": [],
+    "status": "expirada",
+    "saved": false,
+    "applied": false
+  }
+]

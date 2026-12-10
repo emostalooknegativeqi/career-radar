@@ -49,19 +49,34 @@ class CareerRadarViewModel(application: Application) : AndroidViewModel(applicat
 
     init {
         viewModelScope.launch {
-            val creds = secretManager.loadCredentials()
-            _uiState.update { it.copy(hasCredentials = creds != null) }
-            // Carrega dados locais se existirem (offline-first)
-            if (creds != null) {
-                // Não sincroniza automaticamente aqui para não gastar rede sem ação do usuário;
-                // a tela inicial chama sync() no primeiro uso.
+            try {
+                val creds = secretManager.loadCredentials()
+                _uiState.update { it.copy(hasCredentials = creds != null) }
+            } catch (e: Exception) {
+                // Keystore indisponível/corrompido não deve fechar o app na abertura.
+                _uiState.update {
+                    it.copy(
+                        hasCredentials = false,
+                        errorMessage = "Não foi possível ler a credencial salva (${e.javaClass.simpleName}). Reconfigure o acesso."
+                    )
+                }
             }
+            // Não sincroniza automaticamente aqui para não gastar rede sem ação do usuário;
+            // a tela inicial chama sync() no primeiro uso.
         }
     }
 
     fun saveCredentials(config: GitHubConfig, token: String, onDone: () -> Unit) {
         viewModelScope.launch {
-            secretManager.saveCredentials(UserCredentials(config, token.trim()))
+            try {
+                secretManager.saveCredentials(UserCredentials(config, token.trim()))
+            } catch (e: Exception) {
+                // Falha do Keystore: permanece na tela de configuração com o erro visível.
+                _uiState.update {
+                    it.copy(errorMessage = "Não foi possível salvar a credencial (${e.javaClass.simpleName}). Tente de novo.")
+                }
+                return@launch
+            }
             _uiState.update { it.copy(hasCredentials = true, errorMessage = null) }
             onDone()
         }

@@ -45,11 +45,15 @@ fun CareerRadarApp(vm: CareerRadarViewModel = viewModel()) {
     val uiState by vm.uiState.collectAsState()
     val navController = rememberNavController()
 
-    // Primeira execução: tela de configuração
-    if (!uiState.hasCredentials) {
-        SetupScreen(vm = vm, onConfigured = {
-            navController.navigate("home") { popUpTo("home") { inclusive = true } }
-        })
+    // Estado local: usuário pode entrar sem configurar (botão "Configurar depois").
+    var enteredWithoutConfig by remember { mutableStateOf(false) }
+
+    // Primeira execução: tela de configuração (ainda não há NavHost composto aqui).
+    // NÃO navegar neste ponto: não existe grafo de navegação definido e chamar
+    // navigate() lança IllegalStateException ("Navigation graph not set") e fecha o app.
+    // A troca para a tela inicial acontece sozinha quando hasCredentials vira true.
+    if (!uiState.hasCredentials && !enteredWithoutConfig) {
+        SetupScreen(vm = vm, onConfigured = { enteredWithoutConfig = true })
         return
     }
 
@@ -88,7 +92,16 @@ fun CareerRadarApp(vm: CareerRadarViewModel = viewModel()) {
                     onReconfigure = { navController.navigate("setup") }
                 )
             }
-            composable("setup") { SetupScreen(vm) { navController.navigate("home") { popUpTo("home") { inclusive = true } } } }
+            composable("setup") {
+                SetupScreen(vm) {
+                    // Dentro do NavHost o grafo existe; volta para a tela inicial
+                    // sem incluir o destino inicial no popUpTo (evita grafo vazio).
+                    navController.navigate("home") {
+                        popUpTo(navController.graph.startDestinationId)
+                        launchSingleTop = true
+                    }
+                }
+            }
             composable(
                 route = "opportunity_detail/{id}",
                 arguments = listOf(navArgument("id") { type = NavType.StringType })
@@ -136,6 +149,7 @@ private fun RowScope.BottomItem(
 @Composable
 fun SetupScreen(vm: CareerRadarViewModel, onConfigured: () -> Unit) {
     val context = LocalContext.current
+    val ui by vm.uiState.collectAsState()
     var owner by remember { mutableStateOf("") }
     var repo by remember { mutableStateOf("") }
     var branch by remember { mutableStateOf("main") }
@@ -207,6 +221,10 @@ fun SetupScreen(vm: CareerRadarViewModel, onConfigured: () -> Unit) {
                 "Não use token clássico com acesso amplo. O app nunca grava o token em arquivos do projeto nem em logs.",
             style = MaterialTheme.typography.bodySmall
         )
+
+        ui.errorMessage?.let {
+            Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium)
+        }
 
         Button(
             onClick = {

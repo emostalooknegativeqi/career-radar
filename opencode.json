@@ -1,0 +1,138 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/big-pickle",
+  "share": "disabled",
+  "autoupdate": false,
+  "instructions": [
+    "AGENTS.md",
+    "knowledge/professional-profile.md",
+    "knowledge/academic-interests.md",
+    "knowledge/course-bibliography.md",
+    "knowledge/professional-experience.md",
+    "knowledge/writing-style.md",
+    "knowledge/target-organizations.md",
+    "knowledge/missing-information.md"
+  ],
+  "agent": {
+    "researcher": {
+      "description": "Pesquisa fontes públicas (notícias, eventos, editais, lançamentos) e devolve achados estruturados com URL, data e fonte. Não escreve arquivos.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/researcher.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": true,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "allow"
+      }
+    },
+    "strategist": {
+      "description": "Define posicionamento e calendário editorial. Devolve pautas estruturadas, sem escrever posts completos.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/strategist.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": false,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "deny"
+      }
+    },
+    "academic-writer": {
+      "description": "Redige textos em português brasileiro a partir de pauta aprovada e de fontes fornecidas. Devolve texto + metadados; não salva sozinho.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/academic-writer.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": false,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "deny"
+      }
+    },
+    "networking-analyst": {
+      "description": "Mapeia instituições e perfis públicos relevantes e propõe abordagens manuais. Não coleta dados privados nem interage com o LinkedIn.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/networking-analyst.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": true,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "allow"
+      }
+    },
+    "career-analyst": {
+      "description": "Analisa vagas publicadas e compara com o perfil real, apontando lacunas. Só reporta vaga com URL e data verificadas.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/career-analyst.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": true,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "allow"
+      }
+    },
+    "proofreader": {
+      "description": "Revisa texto quanto a língua, coesão, precisão conceitual e adequação ao LinkedIn. Aponta problemas e justifica; não reescreve sem autorização.",
+      "mode": "subagent",
+      "model": "opencode/big-pickle",
+      "prompt": "{file:./agents/proofreader.md}",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "patch": false,
+        "bash": false,
+        "task": false,
+        "webfetch": false,
+        "websearch": false
+      },
+      "permission": {
+        "edit": "deny",
+        "bash": "deny",
+        "webfetch": "deny"
+      }
+    }
+  }
+}

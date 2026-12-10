@@ -30,10 +30,26 @@ Verificados em 09/12/2026. Evento passado não é oportunidade — fica registra
 - **Por que importa:** evento gratuito provável, com público de italiano e cultura; conversa possível sem abordagem comercial.
 
 ### Performance "Jumala" — Matteo Melotto
-- **Instituição:** IIC São Paulo
-- **Data:** 11 de dezembro de 2026
+- **Instituição:** IIC São Paulo, com apoio do CCSP (10ª International Performance Art Exhibition, 5 a 13/12/2026)
+- **Data:** 11 de dezembro de 2026, das 16h às 19h
+- **Local:** Centro Cultural São Paulo (Rua Vergueiro, 1000, Liberdade)
 - **URL:** https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/artes-visuais-performance-jumala-de-matteo-melotto/
-- **Por que importa:** evento pontual, esta semana. Se houver interesse real em arte italiana, é ocasião de observar a programação do instituto por dentro.
+- **Por que importa:** evento pontual, entrada gratuita confirmada no site do instituto. Se houver interesse real em arte italiana, é ocasião de observar a programação do instituto por dentro.
+
+### Curso online "Gramática em foco" (revisão de A2)
+- **Instituição:** Puntob em colaboração com o IIC-SP; prof. Lorenzo Bernardini
+- **Período:** 12 de janeiro a 4 de fevereiro de 2027 — terças e quintas, 7h30 às 9h30 (8 aulas, ao vivo, com gravação)
+- **Modalidade:** online; **pago** (valor não verificado)
+- **URL:** https://iicsanpaolo.esteri.it/pt/gli_eventi/calendario/lingua-curso-online-gramatica-em-foco/
+- **Por que importa:** revisa os pontos do A2 que mais geram dúvida (artigos e preposições, passato prossimo, pronomes, condizionale e futuro, congiuntivo, imperativo) — exatamente uso de regra, não leitura.
+- **Ação:** confirmar se o A2 é o nível real de partida antes de pagar; 16 h em quatro semanas não cabem nas 5 h/semana do projeto sem cortar outra coisa.
+
+### Lançamento — "Alucinação Belchior: 50 poetas, 50 poemas, 50 anos"
+- **Instituição:** Editora Quelônio
+- **Data:** 18 de dezembro de 2026, 18h30 — Livraria Espelho (R. Alagoas, 503, Higienópolis, São Paulo)
+- **URL:** https://www.publishnews.com.br/materias/2026/12/09/50-poetas-antologia/
+- **Por que importa:** editora pequena de poesia, livraria de bairro e autores no mesmo espaço, a poucos quarteirões do IIC. Evento com leitura de poemas, o que dá assunto concreto.
+- **Ação:** ir como público; conversa, se houver, sobre um poema específico do livro.
 
 ### Chamada permanente de propostas de eventos — IIC São Paulo
 - **URL:** https://iicsanpaolo.esteri.it/pt/news/dall_istituto/2026/07/propostas-de-eventos/

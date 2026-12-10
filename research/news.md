@@ -66,6 +66,18 @@ Registro de notícias verificadas. Cada entrada foi lida na fonte, não resumida
 
 ---
 
+## 10/12/2026 — Setor do livro: 73,8 mil empregos formais e folha de R$ 4 bilhões
+
+- **Fonte:** PublishNews
+- **Autor:** Guilherme Sobota (pesquisa da CBL com a AVRI, "Impacto e Relevância do Ecossistema do Livro no Brasil", 2ª edição)
+- **URL:** https://www.publishnews.com.br/materias/2026/12/10/setor-do-livro-soma-738-mil-empregos-formais-e-folha-de-r-4-bilhoes/
+- **Resumo:** 73.818 empregos formais em 2025, alta de 1,6% sobre 2023; massa salarial de R$ 4 bi (+12,6%). Crescem impressão (+11,7%) e atacado (+3,4%); varejo cai cerca de 2% e edição de livros recua 1,0% em postos. Empresas ativas sobem 18,5%, com edição abrindo 23,1% mais estabelecimentos e 58% do setor formado por empresários individuais.
+- **Relevância profissional:** o mercado que contrata está mudando de forma — mais casas pequenas, menos vínculo formal na edição. Ajusta a expectativa de entrada: freela e projeto antes de estágio em editora grande.
+- **Possível abordagem:** comentário de mercado sobre o que "mais editoras" significa quando o emprego formal na edição encolhe. Tom descritivo, sem denúncia.
+- **Lido em:** 10/12/2026.
+
+---
+
 ## Pendências de verificação
 
 | Tema | O que falta | Onde verificar |

@@ -53,6 +53,8 @@ Status: `aberta` · `respondida` · `descartada` (não se aplica)
 | G28 | Privacidade do Lattes | exposição de telefone | "O Lattes exibe seu telefone publicamente. Quer ocultar?" | aberta |
 | G29 | Disciplina e semestre da bibliografia | situar a leitura no tempo | "Essa lista é de qual disciplina e você está cursando neste semestre?" | aberta |
 | G30 | Pedidos que você processa na secretaria | exemplos concretos nos posts | "Na secretaria, você processa matrícula, certificado, informação? Quais pedidos passam por você?" | aberta |
+| G31 | Leitura de *Vozes de Tchernóbil* | publicar a nota de leitura de 11/12 | "Você leu o livro? Integralmente, em parte, ou ainda pretende ler?" | aberta |
+| G32 | Publicar texto fora do calendário | decidir se o extra de 11/12 sai | "Quer publicar o post de Tchernóbil como extra, ou guardar para janeiro?" | aberta |
 
 ## Regra de preenchimento
 

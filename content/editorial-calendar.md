@@ -9,7 +9,7 @@
 | # | Data | Dia | Tema | Pilar | Formato | Estado |
 |---|---|---|---|---|---|---|
 | 1 | 10/12 | qui | O que o revisor faz além de corrigir | Ofício editorial | Nota de leitura | **rascunho escrito** |
-| 2 | 12/12 | sáb | Por que o livro didático sustenta o setor (PNLD) | Ofício editorial | Comentário de mercado | pauta |
+| 2 | 12/12 | sáb | Por que o livro didático sustenta o setor (PNLD) | Ofício editorial | Comentário de mercado | **rascunho escrito** |
 | 3 | 15/12 | ter | O que a *terza rima* faz que a prosa não faz | Leitura literária | Nota de leitura | **rascunho escrito** |
 | 4 | 17/12 | qui | Norma, variação e a palavra "erro" | Ofício editorial | Ensaio curto | **rascunho escrito** |
 | 5 | 19/12 | sáb | Ler Portugal sem o clichê da saudade | Leitura literária | Nota de leitura | **rascunho escrito** |
@@ -20,6 +20,8 @@
 | 10 | 02/01 | sáb | O Lattes diz o que você fez, não o que você sabe | Bastidores da formação | Ensaio curto | pauta |
 | 11 | 05/01 | ter | O soneto não nasceu com Petrarca | Leitura literária | Nota de leitura | **rascunho escrito** |
 | 12 | 07/01 | qui | Comparar não é hierarquizar | Leitura literária | Ensaio curto | pauta |
+
+**Extra, fora do calendário:** 11/12 — leitura de *Vozes de Tchernóbil*, de Svetlana Aleksiévitch (nota de leitura, 1.697 caracteres). Escrito em `content/drafts/2026-12-11-vozes-de-tchernobil.md`. Não substitui pauta; entra como publicação adicional se houver tempo, e depende de G31.
 
 ## Detalhamento
 

@@ -2,9 +2,9 @@
   "date": "2026-12-10",
   "researchExecuted": true,
   "newJobsFound": 36,
-  "newNewsFound": 15,
+  "newNewsFound": 0,
   "newEventsFound": 17,
   "newPostsSuggested": 0,
   "notes": "Estrutura inicial. Os dados históricos anteriores estão em reports/ e networking/opportunities.md.",
-  "executedAt": "2026-12-10T01:44:17.849356-03:00"
+  "executedAt": "2026-12-10T09:57:39.795632-03:00"
 }

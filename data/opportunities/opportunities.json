@@ -1249,5 +1249,36 @@
     "status": "nova",
     "saved": false,
     "applied": false
+  },
+  {
+    "id": "publishnews-saber-educacao-contrata-assistente-editorial-abff66c3",
+    "title": "Editorial Saber Educação contrata Assistente editorial (PCD) Vaga híbrida em São Paulo (SP) 13 novembro 2026",
+    "organization": "Editorial Saber Educação",
+    "url": "https://www.publishnews.com.br/emprego/saber-educacao-contrata-assistente-editorial/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-13",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Grupo Editorial Pensamento contrata Auxiliar Administrativo / Recepção Vaga presencial em São Paulo (SP) 11 dezembro 2026 Nova Platonic contrata Marketing Criativo & Social Media – Freela Vaga remota ",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/saber-educacao-contrata-assistente-editorial/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
   }
 ]

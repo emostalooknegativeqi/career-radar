@@ -1280,5 +1280,36 @@
     "status": "nova",
     "saved": false,
     "applied": false
+  },
+  {
+    "id": "publishnews-drummond-livraria-contrata-livreiro-13ac14b9",
+    "title": "Nova Comercial DRUMMOND LIVRARIA contrata LIVREIRO Vaga presencial em SÃO PAULO (SP). Faixa salarial: A COMBINAR 14 dezembro 2026",
+    "organization": "Nova Comercial DRUMMOND LIVRARIA",
+    "url": "https://www.publishnews.com.br/emprego/drummond-livraria-contrata-livreiro/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-15",
+    "location": "SÃO PAULO (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Comercial DRUMMOND LIVRARIA contrata LIVREIRO Vaga presencial em SÃO PAULO (SP). Faixa salarial: A COMBINAR 14 dezembro 2026 Nova Administrativo Grupo Editorial Pensamento contrata Auxiliar Administrativo / Recepção",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/drummond-livraria-contrata-livreiro/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
   }
 ]

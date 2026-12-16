@@ -1311,5 +1311,36 @@
     "status": "nova",
     "saved": false,
     "applied": false
+  },
+  {
+    "id": "publishnews-grupo-editorial-pensamento-contrata-backoffice-comercial-4ec352c3",
+    "title": "Nova Comercial Grupo Editorial Pensamento contrata Backoffice Comercial Vaga presencial em São Paulo (SP) 15 dezembro 2026",
+    "organization": "Nova Comercial Grupo Editorial Pensamento",
+    "url": "https://www.publishnews.com.br/emprego/grupo-editorial-pensamento-contrata-backoffice-comercial/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-16",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 2.112,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Comercial Grupo Editorial Pensamento contrata Backoffice Comercial Vaga presencial em São Paulo (SP) 15 dezembro 2026 Nova Comercial DRUMMOND LIVRARIA contrata LIVREIRO Vaga presencial em SÃO PAULO (SP). Faixa salar",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/grupo-editorial-pensamento-contrata-backoffice-comercial/",
+    "compatibilityScore": 3.5,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0,5) — relação com: office."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-15T05:38:37.279644-03:00",
-  "nextResearchSchedule": "2026-12-15T08:17:00-03:00",
-  "newJobs": 41,
+  "lastUpdated": "2026-12-16T02:01:44.089263-03:00",
+  "nextResearchSchedule": "2026-12-16T08:17:00-03:00",
+  "newJobs": 42,
   "newSuggestedPosts": 2,
   "newsRecent": [
     {
@@ -236,6 +236,37 @@
       "applied": false
     },
     {
+      "id": "publishnews-grupo-editorial-pensamento-contrata-backoffice-comercial-4ec352c3",
+      "title": "Nova Comercial Grupo Editorial Pensamento contrata Backoffice Comercial Vaga presencial em São Paulo (SP) 15 dezembro 2026",
+      "organization": "Nova Comercial Grupo Editorial Pensamento",
+      "url": "https://www.publishnews.com.br/emprego/grupo-editorial-pensamento-contrata-backoffice-comercial/",
+      "category": "job",
+      "publishedDate": null,
+      "discoveredDate": "2026-12-16",
+      "location": "São Paulo (SP)",
+      "mode": "presencial",
+      "salary": "R$ 2.112,00",
+      "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Comercial Grupo Editorial Pensamento contrata Backoffice Comercial Vaga presencial em São Paulo (SP) 15 dezembro 2026 Nova Comercial DRUMMOND LIVRARIA contrata LIVREIRO Vaga presencial em SÃO PAULO (SP). Faixa salar",
+      "requirements": [],
+      "educationRequired": null,
+      "applicationDeadline": null,
+      "linkToApply": "https://www.publishnews.com.br/emprego/grupo-editorial-pensamento-contrata-backoffice-comercial/",
+      "compatibilityScore": 3.5,
+      "compatibilityJustification": [
+        "Função (1) — atividade editorial (revisão/preparação/produção).",
+        "Entrada (1) — estágio/júnior compatível com formação em curso.",
+        "Lugar (1) — presencial em São Paulo capital.",
+        "Prazo (0) — data de publicação não informada pela fonte.",
+        "Ferramenta (0,5) — relação com: office."
+      ],
+      "skillsToDevelop": [
+        "Confirmar vigência da vaga antes de se candidatar"
+      ],
+      "status": "nova",
+      "saved": false,
+      "applied": false
+    },
+    {
       "id": "editora-online-2026-12-04",
       "title": "Freelancer — Redator(a) de conteúdo",
       "organization": "Editora Online",
@@ -263,37 +294,6 @@
       ],
       "skillsToDevelop": [
         "Repertório de conteúdo religioso (se avaliar como pertinente)"
-      ],
-      "status": "nova",
-      "saved": false,
-      "applied": false
-    },
-    {
-      "id": "publishnews-carochinha-editora-contrata-advogadoa-2b948161",
-      "title": "Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026",
-      "organization": "Nova Administrativo Carochinha Editora",
-      "url": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
-      "category": "job",
-      "publishedDate": null,
-      "discoveredDate": "2026-12-10",
-      "location": "São Paulo (SP)",
-      "mode": "presencial",
-      "salary": "R$ 2.112,00",
-      "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Administrativo Carochinha Editora contrata Advogado(a) Vaga presencial em São Paulo (SP) 9 dezembro 2026 Nova Produção Gráfica Global Editora e Distribuidora contrata Diagramador de livros Vaga presencial em São Pau",
-      "requirements": [],
-      "educationRequired": null,
-      "applicationDeadline": null,
-      "linkToApply": "https://www.publishnews.com.br/emprego/carochinha-editora-contrata-advogadoa/",
-      "compatibilityScore": 3.0,
-      "compatibilityJustification": [
-        "Função (1) — atividade editorial (revisão/preparação/produção).",
-        "Entrada (1) — estágio/júnior compatível com formação em curso.",
-        "Lugar (1) — presencial em São Paulo capital.",
-        "Prazo (0) — data de publicação não informada pela fonte.",
-        "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
-      ],
-      "skillsToDevelop": [
-        "Confirmar vigência da vaga antes de se candidatar"
       ],
       "status": "nova",
       "saved": false,

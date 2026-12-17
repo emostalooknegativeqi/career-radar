@@ -1373,5 +1373,36 @@
     "status": "nova",
     "saved": false,
     "applied": false
+  },
+  {
+    "id": "publishnews-manole-contrata-representante-de-vendas-nordeste-7a897f2a",
+    "title": "Comercial Manole contrata Representante de Vendas – Nordeste Vaga presencial em Salvador (BA) 16 novembro 2026",
+    "organization": "Comercial Manole",
+    "url": "https://www.publishnews.com.br/emprego/manole-contrata-representante-de-vendas-nordeste/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-17",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 3.500,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Thieme Revinter Publicações contrata Assistente de Marketing Vaga híbrida em São Paulo (SP). Faixa salarial: Entre R$ 3.500,00 e R$ 4.000,00 16 dezembro 2026 Nova Comercial Grupo Editorial Pensamento contrata Backof",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/manole-contrata-representante-de-vendas-nordeste/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
   }
 ]

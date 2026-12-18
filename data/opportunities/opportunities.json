@@ -1404,5 +1404,36 @@
     "status": "nova",
     "saved": false,
     "applied": false
+  },
+  {
+    "id": "publishnews-editora-paulus-contrata-vendedor-externo-1bf34032",
+    "title": "Nova Comercial Editora Paulus contrata Vendedor Externo Vaga remota 17 dezembro 2026",
+    "organization": "Nova Comercial Editora Paulus",
+    "url": "https://www.publishnews.com.br/emprego/editora-paulus-contrata-vendedor-externo/",
+    "category": "job",
+    "publishedDate": null,
+    "discoveredDate": "2026-12-18",
+    "location": "São Paulo (SP)",
+    "mode": "presencial",
+    "salary": "R$ 3.500,00",
+    "description": "Buscar vaga Buscar Todas as áreas Administrativo Comercial Comunicação Digital Editorial Estágios Financeiro Freelancer Produção Gráfica Vagas novas publicadas nos últimos 30 dias Nova Comercial Editora Paulus contrata Vendedor Externo Vaga remota 17 dezembro 2026 Nova Thieme Revinter Publicações contrata Assistente de Marketing Vaga híbrida em São Paulo (SP). Faixa salarial: Entre R$ 3.500,00 e R",
+    "requirements": [],
+    "educationRequired": null,
+    "applicationDeadline": null,
+    "linkToApply": "https://www.publishnews.com.br/emprego/editora-paulus-contrata-vendedor-externo/",
+    "compatibilityScore": 3.0,
+    "compatibilityJustification": [
+      "Função (1) — atividade editorial (revisão/preparação/produção).",
+      "Entrada (1) — estágio/júnior compatível com formação em curso.",
+      "Lugar (1) — presencial em São Paulo capital.",
+      "Prazo (0) — data de publicação não informada pela fonte.",
+      "Ferramenta (0) — sem rotina/ferramenta já dominada identificada."
+    ],
+    "skillsToDevelop": [
+      "Confirmar vigência da vaga antes de se candidatar"
+    ],
+    "status": "nova",
+    "saved": false,
+    "applied": false
   }
 ]
